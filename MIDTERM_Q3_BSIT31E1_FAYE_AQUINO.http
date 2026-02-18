@@ -1,0 +1,6 @@
+@MIDTERM_Q3_BSIT31E1_RYDNER_OBEAL_HostAddress = http://localhost:5241
+
+GET {{MIDTERM_Q3_BSIT31E1_RYDNER_OBEAL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
